@@ -1,5 +1,5 @@
 # NOTE: gradescope-build and gradescope-run should be kept in sync
-ARG TAG=0.0.1-pre.1
+ARG TAG=0.0.1-pre.2
 
 FROM pyretautograder/gradescope-build:${TAG} AS build
 
